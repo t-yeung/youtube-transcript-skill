@@ -1,0 +1,19 @@
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+venv/
+# never commit media, transcripts or models
+queue/
+jobs/
+models/
+*.m4a
+*.mp3
+*.wav
+*.webm
+*.json3
+raw.txt
+raw_tw.txt
+captions.txt
+corrected.md
+*.skill
